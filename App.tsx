@@ -1,16 +1,51 @@
-import { View, Text, Button, Alert } from 'react-native';
+import React from "react";
 
-export default function App() {
+function App() {
+  const handleOferta = () => {
+    alert("Aquí puedes consultar la oferta académica disponible.");
+  };
+
+  const handleHorarios = () => {
+    alert("Consulta los horarios de clases y atención.");
+  };
+
+  const handleContacto = () => {
+    alert("Información de contacto de la institución.");
+  };
+
   return (
-    <View>
-      <Text>EDUAPP</Text>
-      <Text>Menú principal</Text>
-      <Button title="Mis cursos"
-        onPress={() => Alert.alert('Cursos', 'Aquí estarán tus cursos')} />
-      <Button title="Tareas"
-        onPress={() => Alert.alert('Tareas', 'Aquí estarán tus tareas')} />
-      <Button title="Perfil"
-        onPress={() => Alert.alert('Perfil', 'Aquí estará tu perfil')} />
-    </View>
+    <div style={{ 
+      textAlign: "center", 
+      marginTop: "50px", 
+      fontFamily: "Arial" 
+    }}>
+      <h1>Institución Educativa Ejemplo</h1>
+      <h2>¡Bienvenido a nuestra plataforma!</h2>
+
+      <div style={{ marginTop: "40px" }}>
+        <button 
+          onClick={handleOferta}
+          style={{ padding: "10px 20px", margin: "10px", fontSize: "16px" }}
+        >
+          Oferta Académica
+        </button>
+
+        <button 
+          onClick={handleHorarios}
+          style={{ padding: "10px 20px", margin: "10px", fontSize: "16px" }}
+        >
+          Horarios
+        </button>
+
+        <button 
+          onClick={handleContacto}
+          style={{ padding: "10px 20px", margin: "10px", fontSize: "16px" }}
+        >
+          Contacto
+        </button>
+      </div>
+    </div>
   );
 }
+
+export default App;
