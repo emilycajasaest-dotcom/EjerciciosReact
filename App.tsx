@@ -1,51 +1,33 @@
-import React from "react";
+import React from 'react';
+import { StyleSheet, Text, View, Button, Alert } from 'react-native';
 
-function App() {
-  const handleOferta = () => {
-    alert("Aquí puedes consultar la oferta académica disponible.");
-  };
-
-  const handleHorarios = () => {
-    alert("Consulta los horarios de clases y atención.");
-  };
-
-  const handleContacto = () => {
-    alert("Información de contacto de la institución.");
-  };
-
+export default function App() {
   return (
-    <div style={{ 
-      textAlign: "center", 
-      marginTop: "50px", 
-      fontFamily: "Arial" 
-    }}>
-      <h1>Institución Educativa Ejemplo</h1>
-      <h2>¡Bienvenido a nuestra plataforma!</h2>
+    <View style={styles.container}>
+      <Text style={styles.titulo}>Mi agenda</Text>
+      <Text style={styles.subtitulo}>Estudiante: Tu Nombre</Text>
 
-      <div style={{ marginTop: "40px" }}>
-        <button 
-          onClick={handleOferta}
-          style={{ padding: "10px 20px", margin: "10px", fontSize: "16px" }}
-        >
-          Oferta Académica
-        </button>
-
-        <button 
-          onClick={handleHorarios}
-          style={{ padding: "10px 20px", margin: "10px", fontSize: "16px" }}
-        >
-          Horarios
-        </button>
-
-        <button 
-          onClick={handleContacto}
-          style={{ padding: "10px 20px", margin: "10px", fontSize: "16px" }}
-        >
-          Contacto
-        </button>
-      </div>
-    </div>
+      <Button title="Clases" onPress={() => Alert.alert('Clases', 'Tienes clase de Programación')} />
+      <Button title="Actividades" onPress={() => Alert.alert('Actividades', 'Entrenamiento a las 4 PM')} />
+      <Button title="Recordatorios" onPress={() => Alert.alert('Recordatorios', 'Entregar la tarea')} />
+    </View>
   );
 }
 
-export default App;
+const styles = StyleSheet.create({
+  container: {
+    flex: 1,
+    justifyContent: 'center',
+    alignItems: 'center',
+    gap: 15,
+  },
+  titulo: {
+    fontSize: 24,
+    fontWeight: 'bold',
+  },
+  subtitulo: {
+    fontSize: 16,
+    color: '#666',
+    marginBottom: 10,
+  },
+});
