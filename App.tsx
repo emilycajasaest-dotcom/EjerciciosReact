@@ -1,5 +1,5 @@
 import React from 'react';
-import { StyleSheet, View, Text, Button, Alert } from 'react-native';
+import { StyleSheet, View, Text, Button } from 'react-native';
 
 export default function App() {
   return (
@@ -8,7 +8,7 @@ export default function App() {
       <Button
         title="HOLA PROFE" 
         color="#BFA399"           
-        onPress={() => Alert.alert('Excelente')}
+        onPress={() => alert('Excelente ')}
       />
     </View>
   );
@@ -17,7 +17,7 @@ export default function App() {
 const styles = StyleSheet.create({
   container: {
     flex: 1,
-    backgroundColor: '#E0D4C2',  
+    backgroundColor: '#E0D4C2',
     justifyContent: 'center',
     alignItems: 'center',
     padding: 20,
