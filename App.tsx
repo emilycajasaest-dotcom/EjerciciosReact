@@ -4,30 +4,36 @@ import { StyleSheet, View, Text, Button } from 'react-native';
 export default function App() {
   return (
     <View style={styles.container}>
-      <Text style={styles.titulo}>EDUAPP</Text>
-      <Text style={styles.subtitulo}>Menú principal</Text>
+      {/* Nombre real de la institución */}
+      <Text style={styles.institucion}>Unidad Educativa Técnico Salesiano</Text>
+      
+      {/* Mensaje de bienvenida */}
+      <Text style={styles.bienvenida}>¡Bienvenidos a nuestra comunidad educativa!</Text>
 
+      {/* Botón 1: Oferta académica */}
       <View style={styles.contenedorBoton}>
         <Button 
-          title="Mis cursos"
-          color="#729DA6"
-          onPress={() => alert('Cursos: Aquí estarán tus cursos')} 
+          title="Oferta académica"
+          color="#8F6B3E"
+          onPress={() => alert('Oferta académica UETS: Bachillerato Técnico, Bachillerato General Unificado y Especialidades.')} 
         />
       </View>
 
+      {/* Botón 2: Horarios */}
       <View style={styles.contenedorBoton}>
         <Button 
-          title="Tareas"
-          color="#A8A287"
-          onPress={() => alert('Tareas: Aquí estarán tus tareas')} 
+          title="Horarios"
+          color="#7E846B"
+          onPress={() => alert('Horarios UETS: Jornada Matutina y Vespertina | Atención: 07:00 a 15:00.')} 
         />
       </View>
 
+      {/* Botón 3: Contacto con los datos exactos de tu imagen */}
       <View style={styles.contenedorBoton}>
         <Button 
-          title="Perfil"
-          color="#8cacb3"
-          onPress={() => alert('Perfil: Aquí estará tu perfil')} 
+          title="Contacto"
+          color="#BFA17A"
+          onPress={() => alert('Contacto UETS:\n Dirección: Av. Don Bosco y Felipe II, Cuenca, Ecuador\n Teléfonos: (07) 2814-274 / (07) 2882-606\n✉️ Email: uets@uets.edu.ec')} 
         />
       </View>
     </View>
@@ -37,22 +43,22 @@ export default function App() {
 const styles = StyleSheet.create({
   container: {
     flex: 1,
-    backgroundColor: '#e9cfb8', // Fondo crema beige cálido
+    backgroundColor: '#f1e4c9', 
     justifyContent: 'center',
     alignItems: 'center',
     padding: 20,
   },
-  titulo: {
-    fontSize: 28,
+  institucion: {
+    fontSize: 24,
     fontWeight: 'bold',
-    color: '#97b8be', // Azul verdoso
-    marginBottom: 6,
+    color: '#6F4F2A', 
+    marginBottom: 8,
     textAlign: 'center',
   },
-  subtitulo: {
-    fontSize: 18,
+  bienvenida: {
+    fontSize: 16,
     fontWeight: '600',
-    color: '#735645', // Gris oliva neutro
+    color: '#7E846B', 
     marginBottom: 30,
     textAlign: 'center',
   },
