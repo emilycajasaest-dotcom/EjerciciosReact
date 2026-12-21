@@ -4,8 +4,12 @@ import { StyleSheet, View, Text } from 'react-native';
 export default function App() {
   return (
     <View style={styles.container}>
-      <Text style={styles.titulo}>Bienvenidos a mi app</Text>
-      <Text style={styles.subtitulo}>Estoy aprendiendo React Native</Text>
+      <View style={styles.tarjeta}>
+        <Text style={styles.titulo}>MI PERFIL</Text>
+        <Text style={styles.texto}>Nombre: Viviana Cajas</Text>
+        <Text style={styles.texto}>Curso: Segundo BGU</Text>
+        <Text style={styles.texto}>Especialidad: Desarrollo de Software</Text>
+      </View>
     </View>
   );
 }
@@ -13,21 +17,29 @@ export default function App() {
 const styles = StyleSheet.create({
   container: {
     flex: 1,
-    backgroundColor: '#170C40', 
+    backgroundColor: '#969982', 
     justifyContent: 'center',
     alignItems: 'center',
     padding: 20,
   },
+  tarjeta: {
+    backgroundColor: '#EDC2BB', 
+    padding: 24,
+    borderRadius: 12,
+    width: '100%',
+    borderWidth: 1,
+    borderColor: '#969982', 
+  },
   titulo: {
-    fontSize: 28,
+    fontSize: 24,
     fontWeight: 'bold',
-    color: '#F2E1AE', 
-    marginBottom: 12,
+    color: '#dcf1ab', 
+    marginBottom: 16,
     textAlign: 'center',
   },
-  subtitulo: {
-    fontSize: 18,
-    color: '#D9CEAD', 
-    textAlign: 'center',
+  texto: {
+    fontSize: 16,
+    color: '#223E47', 
+    marginBottom: 8,
   },
 });
